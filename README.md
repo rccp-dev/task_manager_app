@@ -1,17 +1,26 @@
-# task_manager_app
+# Task Manager App
 
-A new Flutter project.
+Este projeto foi desenvolvido como parte de um processo seletivo, com o objetivo de demonstrar fundamentos práticos no desenvolvimento de aplicações.
 
-## Getting Started
+## Sobre o projeto
 
-This project is a starting point for a Flutter application.
+Optei por construir um gerenciador de tarefas (task manager) por ser uma aplicação enxuta, mas suficiente para evidenciar conceitos essenciais. A proposta não foi complexidade, e sim clareza na execução.
 
-A few resources to get you started if this is your first Flutter project:
+Com ele, consigo demonstrar de forma objetiva:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Estruturação de widgets/componentes
+- Gerenciamento de estado
+- Entrada e manipulação de dados
+- Renderização dinâmica de listas
+- Interação com o usuário
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Funcionalidades
+- Adição de tarefas
+- Listagem dinâmica
+- Atualização de estado em tempo real
+- Interações básicas com os itens da lista
+
+## Documentação
+
+Para mais detalhes acesse:
+https://www.notion.so/mws-workspace/Task-manager-app-33b9662ad1928047a3bbe9080be02dec?source=copy_link
